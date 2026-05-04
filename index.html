@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>CRM Pro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <h2>CRM Pro</h2>
+    <nav>
+      <button onclick="nav('dashboard')">Dashboard</button>
+      <button onclick="nav('clientes')">Clientes</button>
+      <button onclick="nav('pedidos')">Pedidos</button>
+      <button onclick="nav('entregas')">Entregas</button>
+    </nav>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+
+    <!-- DASHBOARD -->
+    <section id="dashboard" class="page active">
+      <h1>Dashboard</h1>
+
+      <div class="cards">
+        <div class="card">💰 R$ 2.450 Hoje</div>
+        <div class="card">👥 120 Clientes</div>
+        <div class="card">🚚 8 Entregas</div>
+      </div>
+    </section>
+
+    <!-- CLIENTES -->
+    <section id="clientes" class="page">
+      <h1>Clientes</h1>
+
+      <input id="busca-clientes" placeholder="Buscar cliente..." />
+
+      <div id="alfabeto" class="alfabeto"></div>
+
+      <div id="clientes-lista" class="grid"></div>
+    </section>
+
+    <!-- PEDIDOS -->
+    <section id="pedidos" class="page">
+      <h1>Pedidos</h1>
+      <div id="pedidos-lista" class="grid"></div>
+    </section>
+
+    <!-- ENTREGAS -->
+    <section id="entregas" class="page">
+      <h1>Entregas</h1>
+      <button onclick="abrirRota()">🚚 Abrir Rota</button>
+      <div id="entregas-lista" class="grid"></div>
+    </section>
+
+  </main>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
